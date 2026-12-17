@@ -151,11 +151,11 @@ name .cn-name {
 }
 
 .profile-photo {
-  width: 85%;
-  max-width: 212px;
-  border-radius: 16px;
+  width: 78%;
+  max-width: 170px;
+  border-radius: 14px;
   border: 1px solid rgba(15, 23, 42, 0.08);
-  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.10);
+  box-shadow: 0 10px 26px rgba(15, 23, 42, 0.09);
   transition: transform 0.22s ease, box-shadow 0.22s ease;
 }
 
@@ -613,7 +613,7 @@ span.highlight {
   }
 
   .profile-photo {
-    width: 150px;
+    width: 132px;
   }
 
   .pub-row td {
